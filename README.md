@@ -2,7 +2,7 @@
 
 ![bintang toba](art/bintang-toba.png
 
----
+
 
 ## Fitur
 - Semua filter yang ada di Lichess (kecuali beberapa variasi pembukaan kecil), ditambah rentang rating.
@@ -16,7 +16,7 @@
 - Mengekspor bagian dari pencarian ke PDF.
 - Menyimpan teka-teki sebagai berkas .jpg.
 
----
+
 
 ### **Dukungan Engine Eksternal**
 Untuk analisis yang lebih akurat dan mendalam, Anda dapat mengunduh dan menghubungkan engine **Stockfish** secara manual:
@@ -26,4 +26,3 @@ Untuk analisis yang lebih akurat dan mendalam, Anda dapat mengunduh dan menghubu
     1. Pilih file *binary* yang sesuai dengan sistem operasi Anda.
     2. Pada menu **Papan Analisis** di dalam aplikasi, arahkan ke lokasi file yang telah diunduh untuk mengaktifkan analisis tingkat master.
 
----
