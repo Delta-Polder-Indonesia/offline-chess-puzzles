@@ -1,16 +1,29 @@
 # offline-chess-puzzles
 
-![bintang toba](art/bintang-toba.png)
+![bintang toba](art/bintang-toba.png
 
-## Features
-- All the filters we have in Lichess (except a few minor opening variations), plus rating range
-- Flip the board to solve from the opponent's perspective (to practice seeing what is being threatened against us)
-- A few piece themes and a bunch of board themes
-- Analysis board (with basic engine support)
-- Hint (see which piece to move)
-- Settings are remembered and loaded when you open the app again
-- Navigate to the previous/next puzzles
-- Favorite puzzles and search those favorites
-- Export part of the search to PDF
-- Save puzzle as a .jpg file
+---
 
+## Fitur
+- Semua filter yang ada di Lichess (kecuali beberapa variasi pembukaan kecil), ditambah rentang rating.
+- Membalik papan untuk menyelesaikan dari sudut pandang lawan (untuk melatih kemampuan melihat ancaman terhadap kita).
+- Beberapa tema bidak dan berbagai tema papan.
+- Papan analisis (dengan dukungan mesin catur/engine dasar).
+- Petunjuk/Hint (melihat bidak mana yang harus digerakkan).
+- Pengaturan diingat dan dimuat kembali saat Anda membuka aplikasi.
+- Navigasi ke teka-teki sebelumnya/berikutnya.
+- Menandai teka-teki favorit dan mencari di dalam daftar favorit tersebut.
+- Mengekspor bagian dari pencarian ke PDF.
+- Menyimpan teka-teki sebagai berkas .jpg.
+
+---
+
+### **Dukungan Engine Eksternal**
+Untuk analisis yang lebih akurat dan mendalam, Anda dapat mengunduh dan menghubungkan engine **Stockfish** secara manual:
+
+*   **Unduh Stockfish:** Dapatkan versi terbaru (tersedia untuk Windows [stockfishchess.org/download](https://stockfishchess.org/download/)
+*   **Cara Penggunaan:** 
+    1. Pilih file *binary* yang sesuai dengan sistem operasi Anda.
+    2. Pada menu **Papan Analisis** di dalam aplikasi, arahkan ke lokasi file yang telah diunduh untuk mengaktifkan analisis tingkat master.
+
+---
